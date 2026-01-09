@@ -4,6 +4,8 @@ WORKDIR /app
 
 # Install Jupyter
 RUN pip install --no-cache-dir jupyter
+RUN pip install --no-cache-dir torch
+RUN pip install --no-cache-dir numpy
 
 # Copy notebook files
 COPY . .
